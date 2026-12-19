@@ -154,15 +154,4 @@ The agent currently has access to the `math.add` tool. Changing its instructions
 - [DNotifier Quickstart](https://dnotifier.gitbook.io/product-docs/getting-started/quickstart)
 - [DNotifier Python SDK](https://pypi.org/project/dnotifier/)
 
-## Acknowledgements
 
-Built while learning and experimenting with the [DNotifier Python SDK](https://github.com/dnotifier-ai/dnotifier-python-getting-started).
-
-This project is based on the DNotifier getting-started example, with my own setup and customizations.
-
-## License
-
-This project retains the original MIT license. See the [LICENSE](https://github.com/dnotifier-ai/dnotifier-python-getting-started/blob/main/LICENSE) file for details.
-=======
-# my-first-dnotifier-ai-agent
->>>>>>> 896c05af65e2ff678b6b257e548fe4705bae5d81
