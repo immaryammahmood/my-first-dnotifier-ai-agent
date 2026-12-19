@@ -63,7 +63,7 @@ async def main() -> int:
             model="gpt-4o-mini",
             tools=[add],
             permissions={"math.add": ["execute"]},
-            observability=True,  # shows the run in the portal under Observe > Traces
+            observability=False,  # shows the run in the portal under Observe > Traces
         )
 
         # 4. Run it.
