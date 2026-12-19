@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # My First AI Agent with DNotifier
 
 Get started with [DNotifier](https://www.dnotifier.com/), an AI agent platform. Connect from Python, configure your first AI agent, and run it using the DNotifier Python SDK.
