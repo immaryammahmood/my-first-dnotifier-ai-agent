@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My First AI Agent with DNotifier
 
 Get started with [DNotifier](https://www.dnotifier.com/), an AI agent platform. Connect from Python, configure your first AI agent, and run it using the DNotifier Python SDK.
@@ -163,3 +164,6 @@ This project is based on the DNotifier getting-started example, with my own setu
 ## License
 
 This project retains the original MIT license. See the [LICENSE](https://github.com/dnotifier-ai/dnotifier-python-getting-started/blob/main/LICENSE) file for details.
+=======
+# my-first-dnotifier-ai-agent
+>>>>>>> 896c05af65e2ff678b6b257e548fe4705bae5d81
